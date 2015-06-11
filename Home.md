@@ -1,4 +1,4 @@
 Code is available in the [Releases](https://github.com/weiglemc/tmix-ns3/releases) section for ns-3.14.1 and earlier.  Code is available at http://www.nsnam.org for later versions.  We have versions available for
- * ns-3.21 - see [Tmix in ns-3.21 Instructions](https://github.com/weiglemc/tmix-ns3/wiki/Tmix-in-ns-3.21)
- * ns-3.13, ns-3.14.1 - see [Tmix in ns-3.13 and ns-3.14.1 Instructions](https://github.com/weiglemc/tmix-ns3/wiki/Tmix-in-ns-3.13-and-ns-3.14.1)  - *Many thanks to Mats Rosbach from University of Oslo for providing compatibility with ns-3.13 and ns-3.14.1*
- * ns-3.10 - see [Tmix in ns-3.10 instructions](https://github.com/weiglemc/tmix-ns3/wiki/Tmix-in-ns-3.10)
+ * ns-3.21 - see [Tmix in ns-3.21](https://github.com/weiglemc/tmix-ns3/wiki/Tmix-in-ns-3.21)
+ * ns-3.13, ns-3.14.1 - see [Tmix in ns-3.13 and ns-3.14.1](https://github.com/weiglemc/tmix-ns3/wiki/Tmix-in-ns-3.13-and-ns-3.14.1)  - *Many thanks to Mats Rosbach from University of Oslo for providing compatibility with ns-3.13 and ns-3.14.1*
+ * ns-3.10 - see [Tmix in ns-3.10](https://github.com/weiglemc/tmix-ns3/wiki/Tmix-in-ns-3.10)
